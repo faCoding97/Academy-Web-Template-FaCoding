@@ -5,7 +5,7 @@ import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title: `Contact • ${siteData.site.name}`,
-  description: "Get in touch with us",
+  description: "Find ElixFlare Academy's published email and Port Elizabeth location. Explore the demo contact form, which displays the interface only and sends no messages.",
 };
 
 export default function ContactPage() {

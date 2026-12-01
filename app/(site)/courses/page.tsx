@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: `Courses • ${siteData.site.name}`,
-  description: "Browse all courses",
+  description: "Browse free ElixFlare Academy courses in Next.js, React Hooks, TypeScript and Tailwind CSS, with beginner and intermediate levels, durations and course details.",
 };
 
 export default function CoursesPage() {
